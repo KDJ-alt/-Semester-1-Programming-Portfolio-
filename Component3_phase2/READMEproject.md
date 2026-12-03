@@ -10,12 +10,9 @@ First semester portfolio for Programming Fundamentals, covering mainly (for now)
 ## Final Project Details
 **Project Title:** [Smart Travel Planner!]
 
-This project was developed in two phases:
+This project was developed in three phases, this is the third component.
 
-### Component 2 — Phase 1: Main Implementation
-- Built/translated the psudocode to initial working version of the program using basic C++ constructs (variables, conditionals, loops, and functions etc).
-
-### Component 3 — Phase 2: Array-Based Implimentation
+### Component 3 — Phase 2: Array-Based Implimentation + Addition of a new menu option and function
 - Upgraded the Phase 1 by adding **1D/2D arrays** to store and manage details.
 
 ## How to Run
