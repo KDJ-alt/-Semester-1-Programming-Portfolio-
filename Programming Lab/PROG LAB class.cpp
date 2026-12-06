@@ -1,4 +1,4 @@
-// PROG LAB class meow.cpp : This file contains the 'main' function. Program execution begins and ends there.
+// PROG LAB class.cpp : This file contains the 'main' function. Program execution begins and ends there.
 //
 
 #include <iostream>
